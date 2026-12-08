@@ -1,5 +1,7 @@
 # ProtLoc-Mex1
 
+> **Publication:** *Journal of Computational Biophysics and Chemistry* (2026). [Read the paper](https://doi.org/10.1142/S2737416525500322).
+
 ## What it does
 
 This repository provides two trained random-forest models for protein
@@ -236,7 +238,13 @@ The subcellular localization classification models trained for Case 1 and Case 2
 
 ### Citation
 
-If our work has contributed to your research, we would greatly appreciate it if you could cite our work as follows.
+For ProtLoc-Mex1 and its feature-based localization models, cite:
+
+Junhao Liu, Zeyu Luo, Yawen Sun, Rui Wang, Xin Li, XinYun Ye, Dong-Qing Wei, and Yu-Juan Zhang. ProtLoc-Mex1: Interpretable Analysis of Amino Acids Sequence Chemical Feature and GO Annotations for Predicting Protein Subcellular Localization. *Journal of Computational Biophysics and Chemistry* (2026). [https://doi.org/10.1142/S2737416525500322](https://doi.org/10.1142/S2737416525500322).
+
+#### Related publication
+
+The ESM2 feature-representation study is related work:
 
 Zeyu Luo, Rui Wang, Yawen Sun, Junhao Liu, Zongqing Chen, Yu-Juan Zhang, Interpretable feature extraction and dimensionality reduction in ESM2 for protein localization prediction, Briefings in Bioinformatics, Volume 25, Issue 2, March 2024, bbad534, https://doi.org/10.1093/bib/bbad534.
 
